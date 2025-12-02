@@ -1,0 +1,10 @@
+{
+  "movies": [
+    {
+      "id": "07df",
+      "title": "barbie",
+      "genre": "cutesy",
+      "year": 2006
+    }
+  ]
+}
